@@ -36,6 +36,6 @@ To explore innovative ideas, embrace continuous learning and build solutions tha
 
 I'm always interested in innovation, collaboration, entrepreneurship and opportunities to build something meaningful.
 
-**GitHub:(https://github.com/haldejoan16609)
+**GitHub: (https://github.com/haldejoan16609)
 
 *Ideas into innovation. Innovation into impact.*
