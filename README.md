@@ -1,4 +1,4 @@
-Perpetua Joan 
+Perpetua Joan, 
 Entrepreneur | Innovation Enthusiast | Building Solutions for a Better India
 
 Welcome to my personal space on GitHub!
